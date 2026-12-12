@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Xiaorui Su</title>
-  <meta name="description" content="Xiaorui Su — Postdoctoral Fellow, Zitnik Lab, Harvard Medical School. AI agents for medicine. On the academic job market." />
+  <meta name="description" content="Xiaorui Su — Postdoctoral Fellow, Zitnik Lab, Harvard Medical School. AI in medicine and biomedical discovery: medical reasoning agents, clinical foundation models, and therapeutics." />
   <meta property="og:title" content="Xiaorui Su" />
-  <meta property="og:description" content="Postdoctoral Fellow, Harvard Medical School — AI agents for medicine. On the academic job market." />
+  <meta property="og:description" content="Postdoctoral Fellow, Harvard Medical School — AI in medicine and biomedical discovery, from clinical foundation models to agents that reason with evidence." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&display=swap" rel="stylesheet" />
@@ -20,6 +20,7 @@
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
+        <a href="#resources">Resources</a>
         <a href="#talks">Talks</a>
         <a href="#education">Education</a>
       </nav>
@@ -36,7 +37,7 @@
       <div class="head-text">
         <h1 class="name">Xiaorui Su</h1>
         <p class="title">Postdoctoral Fellow · <a href="https://zitniklab.hms.harvard.edu/" target="_blank" rel="noopener">Zitnik Lab</a>, Harvard Medical School</p>
-        <p class="tagline">Building AI that holds up in the clinic, with reasoning that stays faithful to the evidence.</p>
+        <p class="tagline">Advancing AI in medicine and biomedical discovery through learning and reasoning with evidence.</p>
         <nav class="social">
           <a href="mailto:xiaorui_su@hms.harvard.edu">Email</a>
           <a href="https://scholar.google.com/citations?user=Awdn73MAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
@@ -58,11 +59,12 @@
         <a href="https://www.cs.uic.edu/~psyu/" target="_blank" rel="noopener">Prof. Philip S. Yu</a>.
       </p>
       <p>
-        I build <strong>AI agents for medicine</strong> — systems that reason over biomedical knowledge and
-        verify their own evidence, so their outputs are ones clinicians and scientists can trust. My work spans
-        <strong>medical reasoning</strong>, <strong>drug and therapeutic outcome prediction</strong>, and
-        <strong>clinical decision making</strong>, connecting large biomedical knowledge bases with models that
-        can explain and justify what they recommend.
+        My research advances <strong>AI in medicine and biomedical discovery</strong> through
+        <strong>multimodal representation learning</strong>, <strong>knowledge-grounded reasoning</strong>, and
+        <strong>AI agents</strong>. I develop methods that connect molecular and cellular data, clinical records,
+        and biomedical knowledge to understand disease, support scientific discovery, and inform medical
+        decisions. A central goal is to build models that reason with evidence and recognize when the
+        available information is insufficient.
       </p>
       <p>
         My work has been published in leading venues across machine learning and biomedicine, including
@@ -77,9 +79,9 @@
     <section id="research-themes">
       <h2>Research Interests</h2>
       <ul class="works">
-        <li><b>AI agents for medical reasoning</b> — tool-using agents that reason across biomedical knowledge, clinical questions, and treatment decisions, grounding every answer in verifiable evidence (KGARevion).</li>
-        <li><b>Knowledge-grounded clinical AI</b> — foundation models and representations of clinical codes and records that make prediction accurate and evidence-grounded (MedTok).</li>
-        <li><b>AI for drug discovery &amp; biomedical science</b> — models for drug outcomes, drug interactions, and cancer discovery (Madrigal, DDI, Nature BME).</li>
+        <li><b>AI Agents for Medical Reasoning and Decision Support</b> — agents that use biomedical knowledge and tools, check their claims against evidence, and support therapeutic reasoning and drug safety assessment. Recent work includes KGARevion and <a href="#pvigil">PVigil</a>, with <a href="#pvatlas">PVAtlas</a> providing an environment for training and evaluation.</li>
+        <li><b>Clinical Representation Learning and Foundation Models</b> — representations and methods for clinical foundation models that connect medical concepts and patient records with biomedical knowledge to support prediction and reasoning, including MedTok.</li>
+        <li><b>AI for Biomedical Discovery and Therapeutics</b> — models of molecular and cellular relationships to identify disease-associated genes, predict molecular properties and drug interactions, and investigate therapeutic outcomes, including TREE and Madrigal.</li>
       </ul>
     </section>
 
@@ -88,6 +90,7 @@
       <h2>News</h2>
       <div class="news-scroll">
       <ul class="news">
+        <li><span class="date">Dec 2026</span><span>Introducing <a href="#pvigil"><strong>PVigil</strong></a>, an AI agent for drug safety assessment with reasoning linked to supporting records, and <a href="#pvatlas"><strong>PVAtlas</strong></a>, its environment for training and evaluation. <a href="https://www.alphaxiv.org/abs/2612.pvigil-verifiable-drug-safety-monitoring" target="_blank" rel="noopener">Read the preprint</a>.</span></li>
         <li><span class="date">Aug 2026</span><span><strong>Cancer-gene identification via single-cell contrastive learning</strong> accepted (in principle) at <em>Nature Communications</em>.</span></li>
         <li><span class="date">Aug 2026</span><span>Invited talk, <em>Towards Agentic AI in Biomedical Reasoning Problems</em>, at the Joint Statistical Meetings (JSM), USA.</span></li>
         <li><span class="date">Jul 2026</span><span><strong>Activity Cliff-Informed Contrastive Learning</strong> accepted (in principle) at <em>Nature Communications</em>.</span></li>
@@ -109,6 +112,22 @@
     <section id="publications">
       <h2>Selected Publications</h2>
       <p class="pub-note"><span class="star">†</span> equal contribution · <span class="star">‡</span> corresponding author · full list on <a href="https://scholar.google.com/citations?user=Awdn73MAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+      <div class="pub" id="pvigil">
+        <div class="thumb"><a href="https://zitniklab.hms.harvard.edu/PVigil/" target="_blank" rel="noopener"><img src="assets/pubs/pvigil.gif" alt="PVigil queries records in PVAtlas and links its reasoning to evidence" loading="lazy" /></a></div>
+        <div class="pub-body">
+          <div class="pub-title">An AI Agent With Verifiable Reasoning for Global Monitoring of Drug Safety</div>
+          <div class="pub-desc">PVigil learns through reinforcement learning in PVAtlas to assess drug safety cases, link reasoning steps to supporting records, and defer decisions when evidence is insufficient.</div>
+          <div class="pub-authors"><b>Xiaorui Su</b>†, Michelle Dai†, Jeffery L. Painter, Ying Jin, Gregory E. Powell, Darmendra Ramcharran, Vijay Kara, Andrew Bate, Marinka Zitnik‡</div>
+          <div class="pub-venue">Preprint, 2026</div>
+          <div class="pub-links">
+            <a class="btn" href="https://www.alphaxiv.org/abs/2612.pvigil-verifiable-drug-safety-monitoring" target="_blank" rel="noopener">Preprint</a>
+            <a class="btn" href="https://zitniklab.hms.harvard.edu/PVigil/" target="_blank" rel="noopener">Project</a>
+            <a class="btn" href="https://github.com/mims-harvard/PVigil" target="_blank" rel="noopener">Code</a>
+            <a class="btn" href="#pvatlas">PVAtlas</a>
+          </div>
+        </div>
+      </div>
 
       <div class="pub">
         <div class="thumb"><img src="assets/pubs/ncgene.png" alt="Cancer-gene single-cell model overview" /></div>
@@ -227,6 +246,24 @@
           <div class="pub-authors"><b>Xiaorui Su</b>, Zhuhong You, Deshuang Huang, Lei Wang, Leon Wong, Boya Ji, Bowei Zhao</div>
           <div class="pub-venue">IEEE Transactions on Knowledge and Data Engineering (TKDE), 2023</div>
           <div class="pub-links"><a class="btn" href="https://doi.org/10.1109/TKDE.2022.3154792" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><line x1="9" y1="14" x2="15" y2="14"/><line x1="9" y1="18" x2="13" y2="18"/></svg>Paper</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RESEARCH RESOURCES ===================== -->
+    <section id="resources">
+      <h2>Research Resources</h2>
+      <div class="pub" id="pvatlas">
+        <div class="thumb"><a href="https://zitniklab.hms.harvard.edu/PVAtlas/" target="_blank" rel="noopener"><img src="assets/pubs/pvatlas.png" alt="PVAtlas connects guidelines, drug labels, safety reports, and pharmacology" loading="lazy" /></a></div>
+        <div class="pub-body">
+          <div class="pub-title">PVAtlas: A Verifiable Reasoning Environment for Global Drug Safety</div>
+          <div class="pub-desc">An environment for training and evaluating medical AI agents with drug safety reports, guidelines, drug labels, and pharmacology. It returns records available at the time and in the region of each case, and checks reasoning steps against the cited evidence.</div>
+          <div class="pub-desc">PVAtlas supports <a href="#pvigil">PVigil</a> with tools for querying records and feedback for reinforcement learning.</div>
+          <div class="pub-links">
+            <a class="btn" href="https://zitniklab.hms.harvard.edu/PVAtlas/" target="_blank" rel="noopener">Project</a>
+            <a class="btn" href="https://github.com/mims-harvard/PVAtlas" target="_blank" rel="noopener">Code</a>
+            <a class="btn" href="https://zitniklab.hms.harvard.edu/PVAtlas/#catalogue" target="_blank" rel="noopener">Guideline Catalogue</a>
+          </div>
         </div>
       </div>
     </section>

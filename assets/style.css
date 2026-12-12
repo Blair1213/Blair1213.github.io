@@ -242,6 +242,7 @@ p { color: var(--soft); margin: 0 0 14px; }
   padding: 18px 0;
   border-bottom: 1px solid var(--line);
   align-items: start;
+  scroll-margin-top: 64px;
 }
 .thumb { width: 200px; }
 .thumb svg { width: 30px; height: 30px; }   /* legacy, unused */
@@ -316,4 +317,6 @@ p { color: var(--soft); margin: 0 0 14px; }
 }
 @media (max-width: 460px) {
   .topnav-links { display: none; }
+  .pub { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .thumb { width: 180px; max-width: 100%; }
 }
